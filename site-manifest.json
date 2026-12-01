@@ -4,23 +4,22 @@
   "kind": "static-site",
   "sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "404.html": "ba87166cbda2442fa9861ec62b2276c7274576b405d057bf4b3df5b4b2f81fbf",
+    "404.html": "23530397a62843bfb8d24b73f2f48734f6455ab23243ace626e468ada940f227",
     "CNAME": "996bd00c60405bf457cc9adbb5a75840ed0e8d770c4919543e92e85337ecaf27",
     "assets/grima-mark.png": "bcfeb69e1070ee9793637d1a9e407b75ed0ea76733171678cf5a88eeb6097ef0",
-    "assets/site.css": "8763f4535c23d6f63115ce6d1d132240f3e01b859b08b15d333b679dd71ae24c",
-    "assets/site.js": "a9a00ddfcc2fdc38480f3bd7ce7b2e05273f55fa5aa373a75ff23df018ab937b",
-    "changelog/index.html": "e946032cad09acbf4fd012a6cfd24a8c7da59ea0c08df8aa5be3f0914e0cbc08",
-    "docs/index.html": "967dc5930507a4ffac7c5b1aa03e0ed7be5226d037aa8dfd5e34efdb159da7c1",
-    "index.html": "861dbb9f1e63e35ce11711024f8dd0dbfeb6a34d7e291024d4f248f92a29df97",
+    "assets/site.css": "bb7c895bd218bd703012327765199d83715fa35f48a8816d8e3a2946d780d3ee",
+    "changelog/index.html": "223e4eeeb6a9bf3ca22652591c5832aeeb0fbf8f1dd66e5476b86b95b376b6c7",
+    "docs/index.html": "320319c5036e3f199095df19f05c1ab8a18d1c80261ad11c610d8811fe5375ef",
+    "index.html": "660dbabde62c6863736d34a08da5a3af152491754633d80f6d117fd05efb1d61",
     "licenses/Vibe-LICENSE.txt": "30d26b5b70187611accccc4afddb8eb13ee32d85cdc85b4f77103b86a2dfc056",
     "licenses/Vibe-server-LICENSE.txt": "d982cf50382bd705065d2916a80c9c0e1daefc0e7dcf69aa8f0ec2e94fbc979e",
-    "licenses/index.html": "a97ce3d7d5758530d200debee17830a9e79d7800d98f9a36ebae81ebb68886ef",
-    "models/index.html": "4b8f711f40f3522b1dd2ec85ec3604d9e127495d0fb32fe85129406145726d01",
-    "phone/index.html": "cb6339e90ff12fb1ff98be8e800d55a45a9b37543ffa6d2019d28c79f90d6aa6",
-    "privacy/index.html": "9985f94bcc35bfcdcb75d424157f87151b75028c01024c5107ecd977a9040fd5",
+    "licenses/index.html": "84b34bfa1ee0935bf50f23f9834327414568dc7790f8eefe0f75adfbc25a6a04",
+    "models/index.html": "f745b4da4808df1e954f0cedffd439a1e39f6bfa785a1ced0d87a8687f00436e",
+    "phone/index.html": "1223c5df2deee77e147db864bfb340206324ae95114b96fead8f322bc123d0e7",
+    "privacy/index.html": "62d521cf233f37141ece64ed1d1c990e17b5c461c14693aa0100747fba2a8ad2",
     "product.json": "85c0deaa529f7d9f1bf0a3c1fd8b42ba304ef67ffed897e59243803079ec95fe",
     "robots.txt": "8b5a654a5932bcefee6833269341abc197c858b9050ff8ef91410cea17a41ad5",
     "sitemap.xml": "f2d13b3ef97ea27a5b922be62ecb36997edc9e3b5ac41f416ed9c6617a9b09dd",
-    "support/index.html": "5311d0d02d4e70e5217b83254059af2723744dc3f760428c7392c9b869c44d86"
+    "support/index.html": "c6c82d28beff005654f621f02dac935571aeff02d9a6272adbb4702bcca61e23"
   }
 }
