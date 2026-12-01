@@ -135,3 +135,7 @@ li { padding-left: .3em; margin-block: 12px; }
 }
 .language-list { margin-top: 12px; font-size: 13px; }
 .model-table summary { color: var(--accent); }
+.table-scroll { overflow-x: auto; }
+.model-table { min-width: 580px; }
+.model-table th:nth-child(3), .model-table td:nth-child(3), .model-table th:nth-child(4), .model-table td:nth-child(4) { overflow-wrap: normal; }
+.language-list { max-width: 32ch; }
