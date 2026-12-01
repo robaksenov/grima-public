@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Локальная обработка и внешние подключения имеют разные границы. Вы выбираете источники, модели и разрешения в приложении.">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Данные и конфиденциальность · Grima</title>
+<link rel="canonical" href="https://grima.tech/privacy/">
+<link rel="icon" href="/assets/grima-mark.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="document">
+<a class="skip-link" href="#content">К содержанию</a>
+<header class="site-header shell">
+<a class="brand" href="/" aria-label="Grima — главная"><img src="/assets/grima-mark.png" width="40" height="40" alt=""><span>Grima</span></a>
+<nav class="desktop-nav" aria-label="Основная навигация"><a href="/docs/">Руководство</a><a href="/models/">Модели</a><a href="/phone/">Телефон</a><a href="/support/">Поддержка</a></nav>
+<details class="mobile-nav"><summary>Меню</summary><nav aria-label="Мобильная навигация"><a href="/docs/">Руководство</a><a href="/models/">Модели</a><a href="/phone/">Телефон</a><a href="/support/">Поддержка</a></nav></details>
+</header>
+<main id="content" class="shell" tabindex="-1"><div class="page-heading"><h1>Данные и конфиденциальность</h1><p class="lead">Локальная обработка и внешние подключения имеют разные границы. Вы выбираете источники, модели и разрешения в приложении.</p></div><div class="document-layout"><aside class="toc"><nav aria-label="Содержание страницы"><h2>На этой странице</h2><ul><li><a href="#local">На вашем Mac</a></li><li><a href="#cloud">Облачные модели и подключения</a></li><li><a href="#site">Этот сайт</a></li><li><a href="#diagnostics">Диагностика и поддержка</a></li></ul></nav></aside><article><section class="document-section" id="local"><h2>На вашем Mac</h2><div><p>Записи, расшифровки и Markdown сохраняются в выбранном Vault. Локальные модели обрабатывают материал на устройстве. Папка Vault может синхронизироваться вашим внешним сервисом, если вы сами выбрали такую папку.</p><p>Для захвата звука нужны разрешения macOS и явное включение записи. Индикатор показывает текущую запись. Сохраняйте резервные копии важных материалов средствами, которым доверяете.</p></div></section><section class="document-section" id="cloud"><h2>Облачные модели и подключения</h2><div><p>Облачный провайдер получает данные, необходимые для выбранного запроса. Для подсказок это может быть текст и контекст источников; для облачного распознавания — аудио. Файловые и живые аудиозапросы требуют отдельных согласий.</p><p>Отзыв подключения прекращает дальнейший доступ приложения к нему; он не удаляет автоматически данные, уже обработанные внешним провайдером. Условия хранения и обработки зависят от провайдера.</p><p>Загрузка весов обращается к их хранилищам. Телефон использует транспорт iroh/N0. MCP обращается к выбранному вами серверу и разрешённому инструменту.</p></div></section><section class="document-section" id="site"><h2>Этот сайт</h2><div><p>Сайт не содержит аналитических счётчиков, рекламных пикселей и собственных форм сбора данных. Страницы, стили, JavaScript и изображение загружаются с этого же сайта. Сайт не читает ваш Vault.</p><p>Хостинг GitHub Pages получает технические данные обычного HTTP-запроса, включая IP-адрес. Переход на GitHub Issues, Discussions или сайт поставщика открывает внешний сервис с его правилами.</p><div class="actions"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Политика конфиденциальности GitHub</a></div></div></section><section class="document-section" id="diagnostics"><h2>Диагностика и поддержка</h2><div><p>В официальной локальной сборке Grima аналитика Aptabase отключена. Это не означает отсутствия сетевых обращений выбранных облачных моделей, загрузчиков или телефона.</p><p>Обращения в публичную поддержку видны другим пользователям. Перед отправкой удаляйте из текста, журналов и скриншотов секреты и личные данные.</p><div class="actions"><a href="/support/">Правила обращения в поддержку</a></div></div></section></article></div></main>
+<footer class="site-footer shell">
+<div><a class="brand footer-brand" href="/">Grima</a><p>Записи, к которым можно вернуться.</p></div>
+<nav aria-label="Дополнительная навигация"><a href="/privacy/">Конфиденциальность</a><a href="/licenses/">Компоненты</a><a href="/changelog/">Изменения</a><a href="https://github.com/robaksenov/grima-public">Публичный репозиторий</a></nav>
+<p class="footer-note">Apple Silicon · macOS 14.2+<br>Публичный установщик готовится.</p>
+</footer>
+</body>
+</html>

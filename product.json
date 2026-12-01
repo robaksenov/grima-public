@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "Grima",
+  "siteUrl": "https://grima.tech",
+  "publicRepository": "https://github.com/robaksenov/grima-public",
+  "supportUrl": "https://github.com/robaksenov/grima-public/issues/new",
+  "communityUrl": "https://github.com/robaksenov/grima-public/discussions",
+  "docsPath": "/docs/",
+  "modelsPath": "/models/",
+  "privacyPath": "/privacy/",
+  "phonePath": "/phone/",
+  "changelogPath": "/changelog/",
+  "licensesPath": "/licenses/",
+  "appVersion": "0.19.1",
+  "appBuild": "76",
+  "platform": "Apple Silicon · macOS 14.2+",
+  "publicDownload": null,
+  "phoneClientAvailable": false,
+  "analyticsEnabled": false
+}

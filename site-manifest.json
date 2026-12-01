@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "product": "Grima",
+  "kind": "static-site",
+  "sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "ba87166cbda2442fa9861ec62b2276c7274576b405d057bf4b3df5b4b2f81fbf",
+    "CNAME": "996bd00c60405bf457cc9adbb5a75840ed0e8d770c4919543e92e85337ecaf27",
+    "assets/grima-mark.png": "bcfeb69e1070ee9793637d1a9e407b75ed0ea76733171678cf5a88eeb6097ef0",
+    "assets/site.css": "71e0d82554c13933baa5c1d3ffaa1d2ba6d77420e418f68ca3a472b90ec51437",
+    "assets/site.js": "a9a00ddfcc2fdc38480f3bd7ce7b2e05273f55fa5aa373a75ff23df018ab937b",
+    "changelog/index.html": "e946032cad09acbf4fd012a6cfd24a8c7da59ea0c08df8aa5be3f0914e0cbc08",
+    "docs/index.html": "967dc5930507a4ffac7c5b1aa03e0ed7be5226d037aa8dfd5e34efdb159da7c1",
+    "index.html": "861dbb9f1e63e35ce11711024f8dd0dbfeb6a34d7e291024d4f248f92a29df97",
+    "licenses/Vibe-LICENSE.txt": "30d26b5b70187611accccc4afddb8eb13ee32d85cdc85b4f77103b86a2dfc056",
+    "licenses/Vibe-server-LICENSE.txt": "d982cf50382bd705065d2916a80c9c0e1daefc0e7dcf69aa8f0ec2e94fbc979e",
+    "licenses/index.html": "a97ce3d7d5758530d200debee17830a9e79d7800d98f9a36ebae81ebb68886ef",
+    "models/index.html": "0c352053e7c139c35d950010d05e1406684b88d4a97e47fb5960262b2b016640",
+    "phone/index.html": "cb6339e90ff12fb1ff98be8e800d55a45a9b37543ffa6d2019d28c79f90d6aa6",
+    "privacy/index.html": "9985f94bcc35bfcdcb75d424157f87151b75028c01024c5107ecd977a9040fd5",
+    "product.json": "85c0deaa529f7d9f1bf0a3c1fd8b42ba304ef67ffed897e59243803079ec95fe",
+    "robots.txt": "8b5a654a5932bcefee6833269341abc197c858b9050ff8ef91410cea17a41ad5",
+    "sitemap.xml": "f2d13b3ef97ea27a5b922be62ecb36997edc9e3b5ac41f416ed9c6617a9b09dd",
+    "support/index.html": "5311d0d02d4e70e5217b83254059af2723744dc3f760428c7392c9b869c44d86"
+  }
+}
