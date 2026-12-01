@@ -11,10 +11,10 @@
   "phonePath": "/phone/",
   "changelogPath": "/changelog/",
   "licensesPath": "/licenses/",
-  "appVersion": "0.20.0",
-  "appBuild": "77",
+  "appVersion": "0.22.0",
+  "appBuild": "80",
   "platform": "Apple Silicon · macOS 14.2+",
   "publicDownload": null,
-  "phoneClientAvailable": false,
+  "phoneClientAvailable": true,
   "analyticsEnabled": false
 }

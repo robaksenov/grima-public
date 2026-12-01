@@ -1,0 +1,32 @@
+{
+  "name": "Grima Phone",
+  "short_name": "Grima",
+  "description": "Record on your phone, transcribe on your Grima desktop.",
+  "start_url": "/phone/",
+  "scope": "/phone/",
+  "id": "/phone/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/phone/releases/0.22.0-80-r1/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/phone/releases/0.22.0-80-r1/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/phone/releases/0.22.0-80-r1/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
